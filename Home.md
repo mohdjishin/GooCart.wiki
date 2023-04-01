@@ -65,11 +65,7 @@ GooCart/
 
 ```
 ### **Docker**
-GooCart includes a Dockerfile and docker-compose.yml for easy deployment using Docker. To build and run GooCart with Docker, use the following commands:
-```
-docker-compose up --build
-
-```
+GooCart includes a Dockerfile and docker-compose.yml for easy deployment using Docker. To build and run GooCart with Docker
 
 
 ### **GitHub Actions**

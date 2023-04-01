@@ -74,6 +74,8 @@ docker-compose up --build
 
 ### **GitHub Actions**
 This repository includes GitHub Actions workflows for continuous integration and deployment. The workflows are defined in .github/workflows/ and use self-hosted runners for faster build times and improved security.
+### **Documentation**
+Please see the README.md file for documentation on how to install and use GooCart.
 
 
 ### **Conclusion**
